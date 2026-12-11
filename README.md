@@ -25,17 +25,6 @@ It follows the usual phone calculator behaviour:
 - `200 + 10 %` becomes `220`, because the 10% is taken from the 200
 - With `*` and `/`, it just divides by 100. So `200 * 10 %` is 20.
 
-## Running it
-
-You need Flutter installed ([install guide](https://docs.flutter.dev/get-started/install)). The code uses `Row(spacing: ...)`, so use a fairly recent version.
-
-```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
-flutter pub get
-flutter run
-```
-
 ## Project structure
 
 ```
